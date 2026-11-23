@@ -1,37 +1,88 @@
-<mxfile host="app.diagrams.net">
-  <diagram name="ページ-1" id="p87uFBTJmWzm84Aeb1b_">
-    <mxGraphModel dx="964" dy="667" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
-      <root>
-        <mxCell id="0" />
-        <mxCell id="1" parent="0" />
-        <mxCell id="TizFO1ZbVTflCBL5rcg6-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
-          <mxGeometry height="590" width="430" x="160" y="20" as="geometry" />
-        </mxCell>
-        <mxCell id="TizFO1ZbVTflCBL5rcg6-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="商品一覧へ" vertex="1">
-          <mxGeometry height="40" width="80" x="180" y="60" as="geometry" />
-        </mxCell>
-        <mxCell id="TizFO1ZbVTflCBL5rcg6-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
-          <mxGeometry height="225" width="340" x="205" y="180" as="geometry" />
-        </mxCell>
-        <mxCell id="TizFO1ZbVTflCBL5rcg6-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="カツサンド" vertex="1">
-          <mxGeometry height="50" width="340" x="205" y="110" as="geometry" />
-        </mxCell>
-        <mxCell id="TizFO1ZbVTflCBL5rcg6-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="600 円" vertex="1">
-          <mxGeometry height="40" width="170" x="205" y="425" as="geometry" />
-        </mxCell>
-        <mxCell id="TizFO1ZbVTflCBL5rcg6-6" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="1" vertex="1">
-          <mxGeometry height="40" width="40" x="440" y="425" as="geometry" />
-        </mxCell>
-        <mxCell id="TizFO1ZbVTflCBL5rcg6-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="個" vertex="1">
-          <mxGeometry height="20" width="26" x="490" y="445" as="geometry" />
-        </mxCell>
-        <mxCell id="TizFO1ZbVTflCBL5rcg6-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="カートに入れる" vertex="1">
-          <mxGeometry height="60" width="145" x="400" y="510" as="geometry" />
-        </mxCell>
-        <mxCell id="TizFO1ZbVTflCBL5rcg6-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="カートを見る" vertex="1">
-          <mxGeometry height="60" width="145" x="205" y="510" as="geometry" />
-        </mxCell>
-      </root>
-    </mxGraphModel>
-  </diagram>
+<mxfile host="65bd71144e">
+    <diagram name="ページ-1" id="p87uFBTJmWzm84Aeb1b_">
+        <mxGraphModel dx="960" dy="1148" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="JLnzBYzndN8zNcu_8jqH-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=top;" value="" vertex="1">
+                    <mxGeometry height="447.258064516129" width="370" x="20" y="92.74000000000001" as="geometry"/>
+                </mxCell>
+                <mxCell id="JLnzBYzndN8zNcu_8jqH-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;" value="商品一覧画面" vertex="1">
+                    <mxGeometry height="30" width="100" x="150" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="JLnzBYzndN8zNcu_8jqH-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="〇〇カフェ　メニュー" vertex="1">
+                    <mxGeometry height="45.48" width="370" x="20" y="93.38" as="geometry"/>
+                </mxCell>
+                <mxCell id="JLnzBYzndN8zNcu_8jqH-21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="ドリンク" vertex="1">
+                    <mxGeometry height="30" width="68.84" x="100" y="145.81" as="geometry"/>
+                </mxCell>
+                <mxCell id="JLnzBYzndN8zNcu_8jqH-22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="フード" vertex="1">
+                    <mxGeometry height="30" width="60" x="30" y="145.81" as="geometry"/>
+                </mxCell>
+                <mxCell id="JLnzBYzndN8zNcu_8jqH-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;font style=&quot;font-size: 15px;&quot;&gt;　　カツサンド&lt;/font&gt;" vertex="1">
+                    <mxGeometry height="60" width="250" x="30" y="191.29" as="geometry"/>
+                </mxCell>
+                <mxCell id="JLnzBYzndN8zNcu_8jqH-25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="600 円" vertex="1">
+                    <mxGeometry height="30" width="80" x="280" y="221.29" as="geometry"/>
+                </mxCell>
+                <mxCell id="JLnzBYzndN8zNcu_8jqH-28" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;" value="&lt;span style=&quot;font-size: 15px;&quot;&gt;　　たっぷり卵サンド&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="60" width="250" x="30" y="266.45" as="geometry"/>
+                </mxCell>
+                <mxCell id="JLnzBYzndN8zNcu_8jqH-29" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="600 円" vertex="1">
+                    <mxGeometry height="30" width="80" x="280" y="296.45" as="geometry"/>
+                </mxCell>
+                <mxCell id="JLnzBYzndN8zNcu_8jqH-30" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="以下同じ" vertex="1">
+                    <mxGeometry height="30" width="60" x="168.84" y="436" as="geometry"/>
+                </mxCell>
+                <mxCell id="JLnzBYzndN8zNcu_8jqH-31" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="カートを見る" vertex="1">
+                    <mxGeometry height="37.9" width="190" x="200" y="502.1" as="geometry"/>
+                </mxCell>
+                <mxCell id="JLnzBYzndN8zNcu_8jqH-32" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;カートの中の商品　0 点&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="37.9" width="180" x="20" y="502.1" as="geometry"/>
+                </mxCell>
+                <mxCell id="JLnzBYzndN8zNcu_8jqH-36" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;labelBackgroundColor=none;fillColor=light-dark(#E6E6E6,#EDEDED);" value="&lt;span style=&quot;font-size: 15px;&quot;&gt;　　気まぐれ具だくさんサンド&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="60" width="250" x="30" y="340" as="geometry"/>
+                </mxCell>
+                <mxCell id="JLnzBYzndN8zNcu_8jqH-37" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="600 円" vertex="1">
+                    <mxGeometry height="30" width="80" x="280" y="370" as="geometry"/>
+                </mxCell>
+                <mxCell id="JLnzBYzndN8zNcu_8jqH-38" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#f50535, #ededed);" value="売り切れました" vertex="1">
+                    <mxGeometry height="30" width="100" x="100" y="370" as="geometry"/>
+                </mxCell>
+                <mxCell id="JLnzBYzndN8zNcu_8jqH-2" connectable="0" parent="1" style="group;align=center;verticalAlign=top;fontSize=15;" value="" vertex="1">
+                    <mxGeometry height="470" width="370" x="414" y="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="TizFO1ZbVTflCBL5rcg6-1" parent="JLnzBYzndN8zNcu_8jqH-2" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+                    <mxGeometry height="447.258064516129" width="370" y="22.741935483870968" as="geometry"/>
+                </mxCell>
+                <mxCell id="TizFO1ZbVTflCBL5rcg6-2" parent="JLnzBYzndN8zNcu_8jqH-2" style="rounded=0;whiteSpace=wrap;html=1;" value="商品一覧へ" vertex="1">
+                    <mxGeometry height="30.32258064516129" width="68.83720930232558" x="17.209302325581394" y="45.483870967741936" as="geometry"/>
+                </mxCell>
+                <mxCell id="TizFO1ZbVTflCBL5rcg6-3" parent="JLnzBYzndN8zNcu_8jqH-2" style="rounded=0;whiteSpace=wrap;html=1;" value="カツサンドの写真など" vertex="1">
+                    <mxGeometry height="193.31" width="370" y="128.87" as="geometry"/>
+                </mxCell>
+                <mxCell id="TizFO1ZbVTflCBL5rcg6-4" parent="JLnzBYzndN8zNcu_8jqH-2" style="rounded=0;whiteSpace=wrap;html=1;fontSize=15;" value="〇〇産豚のカツサンド" vertex="1">
+                    <mxGeometry height="45.48" width="370" y="83.39" as="geometry"/>
+                </mxCell>
+                <mxCell id="TizFO1ZbVTflCBL5rcg6-5" parent="JLnzBYzndN8zNcu_8jqH-2" style="rounded=0;whiteSpace=wrap;html=1;fontSize=15;" value="600 円" vertex="1">
+                    <mxGeometry height="60" width="211.25" y="322.18" as="geometry"/>
+                </mxCell>
+                <mxCell id="TizFO1ZbVTflCBL5rcg6-6" parent="JLnzBYzndN8zNcu_8jqH-2" style="whiteSpace=wrap;html=1;aspect=fixed;fontSize=15;" value="1" vertex="1">
+                    <mxGeometry height="60" width="60" x="211.25" y="322.18" as="geometry"/>
+                </mxCell>
+                <mxCell id="TizFO1ZbVTflCBL5rcg6-7" parent="JLnzBYzndN8zNcu_8jqH-2" style="rounded=0;whiteSpace=wrap;html=1;" value="個" vertex="1">
+                    <mxGeometry height="30.32" width="36.05" x="283.95" y="351.85999999999996" as="geometry"/>
+                </mxCell>
+                <mxCell id="TizFO1ZbVTflCBL5rcg6-10" parent="JLnzBYzndN8zNcu_8jqH-2" style="rounded=0;whiteSpace=wrap;html=1;" value="カートに入れる" vertex="1">
+                    <mxGeometry height="45.48" width="370" y="396.7" as="geometry"/>
+                </mxCell>
+                <mxCell id="TizFO1ZbVTflCBL5rcg6-11" parent="JLnzBYzndN8zNcu_8jqH-2" style="rounded=0;whiteSpace=wrap;html=1;" value="カートを見る" vertex="1">
+                    <mxGeometry height="37.9" width="370" y="432.09" as="geometry"/>
+                </mxCell>
+                <mxCell id="JLnzBYzndN8zNcu_8jqH-1" parent="JLnzBYzndN8zNcu_8jqH-2" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;" value="商品注文画面" vertex="1">
+                    <mxGeometry height="30" width="100" x="141.97674418604652" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
 </mxfile>
